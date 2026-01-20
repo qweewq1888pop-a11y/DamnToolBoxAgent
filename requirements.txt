@@ -1,0 +1,12 @@
+# LLM Backend
+llama-cpp-python>=0.3.0
+
+# API Server
+fastapi>=0.100.0
+uvicorn[standard]>=0.20.0
+
+# Web Search
+duckduckgo-search>=6.0.0
+
+# Utilities
+pydantic>=2.0.0

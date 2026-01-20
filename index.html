@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Damn ToolBox Agent</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <span class="logo-icon">🤖</span>
+                    <span class="logo-text">Damn ToolBox</span>
+                </div>
+                <span class="model-badge">Qwen3-4B</span>
+            </div>
+
+            <div class="sidebar-section">
+                <h3>🛠️ Araçlar</h3>
+                <ul class="tool-list">
+                    <li class="tool-item">
+                        <span class="tool-icon">🌐</span>
+                        <span class="tool-name">Web Arama</span>
+                    </li>
+                    <li class="tool-item">
+                        <span class="tool-icon">📄</span>
+                        <span class="tool-name">Dosya Okuma</span>
+                    </li>
+                    <li class="tool-item">
+                        <span class="tool-icon">✏️</span>
+                        <span class="tool-name">Dosya Yazma</span>
+                    </li>
+                    <li class="tool-item">
+                        <span class="tool-icon">⚡</span>
+                        <span class="tool-name">Komut Çalıştır</span>
+                    </li>
+                    <li class="tool-item">
+                        <span class="tool-icon">📁</span>
+                        <span class="tool-name">Dizin Listele</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="sidebar-footer">
+                <button id="clearBtn" class="btn-secondary">
+                    🗑️ Sohbeti Temizle
+                </button>
+                <div class="status-indicator" id="statusIndicator">
+                    <span class="status-dot"></span>
+                    <span class="status-text">Bağlanıyor...</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="chat-container" id="chatContainer">
+                <div class="welcome-message" id="welcomeMessage">
+                    <div class="welcome-icon">🤖</div>
+                    <h1>Damn ToolBox Agent</h1>
+                    <p>İnternette arama yapabilir, dosya okuyabilir/yazabilir ve komut çalıştırabilirim.</p>
+                    <div class="example-prompts">
+                        <button class="example-btn" data-prompt="Python hakkında güncel haberleri ara">
+                            🌐 Web'de ara
+                        </button>
+                        <button class="example-btn" data-prompt="requirements.txt dosyasını oku">
+                            📄 Dosya oku
+                        </button>
+                        <button class="example-btn" data-prompt="Şu anki dizindeki dosyaları listele">
+                            📁 Dizin listele
+                        </button>
+                    </div>
+                </div>
+
+                <div class="messages" id="messages"></div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="input-container">
+                <form id="chatForm" class="chat-form">
+                    <div class="input-wrapper">
+                        <textarea id="messageInput" placeholder="Mesajınızı yazın..." rows="1" autofocus></textarea>
+                        <button type="submit" id="sendBtn" class="send-btn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+                            </svg>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
